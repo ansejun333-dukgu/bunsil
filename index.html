@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>분실물 관리 대장</title>
+    <title>분실물 찾기 프로그램</title>
     <meta
       name="description"
       content="분실물을 Firebase Firestore에 등록·관리하고 보관 경과일과 이관 대상을 계산하는 단일 HTML 웹 애플리케이션"
     />
-    <meta property="og:title" content="분실물 관리 대장" />
+    <meta property="og:title" content="분실물 찾기 프로그램" />
     <meta
       property="og:description"
       content="분실물을 Firebase Firestore에 등록·관리하고 보관 경과일과 이관 대상을 계산하는 단일 HTML 웹 애플리케이션"
@@ -146,6 +146,14 @@
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
+      }
+
+      .creator-credit {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--text-muted);
+        white-space: nowrap;
+        flex-shrink: 0;
       }
 
       /* Buttons */
@@ -731,7 +739,7 @@
     <!-- Top Bar Contract: 3 zones (Brand / Nav Links / Primary Action) -->
     <header class="topbar">
       <div class="topbar-inner">
-        <a href="#top" class="brand">분실물 관리 대장</a>
+        <a href="#top" class="brand">분실물 찾기 프로그램</a>
 
         <nav class="topnav" aria-label="주요 메뉴">
           <a href="#register-section">분실물 등록</a>
@@ -744,6 +752,7 @@
           <button id="authActionBtn" type="button" class="btn btn-primary btn-sm">
             Google 로그인
           </button>
+          <span class="creator-credit">제작자 안세준</span>
         </div>
       </div>
     </header>
@@ -949,7 +958,7 @@
     </main>
 
     <footer class="footer">
-      <span>분실물 관리 대장 · 단일 HTML 정적 웹앱</span>
+      <span>분실물 찾기 프로그램 · 단일 HTML 정적 웹앱</span>
       <span>Firebase Firestore 실시간 저장 및 보관 기한 계산</span>
     </footer>
 
